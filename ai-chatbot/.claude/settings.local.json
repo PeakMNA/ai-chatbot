@@ -24,7 +24,8 @@
       "Bash(telnet:*)",
       "Bash(nc:*)",
       "mcp__MCP_DOCKER__sequentialthinking",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git reset:*)"
     ],
     "deny": []
   },
